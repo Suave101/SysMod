@@ -6,6 +6,7 @@ nav:
       - Design Brief: getting-started/design-brief.md
       - Moscow Selector: getting-started/moscow-selector.md
       - Decision Matrix: getting-started/decision-matrix.md
+  - Architecture: architecture.md
   - Hardware Validation: hardware-validation.md
   - Robot Behavior (Soar): robot-behavior.md
   - Formal Verification:
