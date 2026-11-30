@@ -3,7 +3,7 @@
 <img src="img/logo.svg" alt="SysMod Studio logo" width="128">
 Welcome to the ASSIST Laboratory Systems Modeling Studio Documentation! This site contains everything you need to know to use the SysMod Studio Application.
 
-To get started working with the tool, [click here](./getting-started/installation.md)!
+Start with the [installation guide](getting-started/installation.md), then work through the [Design Brief](getting-started/design-brief.md), [MoSCoW Selector](getting-started/moscow-selector.md), [Decision Matrix](getting-started/decision-matrix.md), [Architecture Canvas](getting-started/architecture-canvas.md), and [Exports](getting-started/exports.md). Consult the [hardware reference](reference/hardware.md) and [verification rules](reference/verification-rules.md) as you wire your model.
 
 ![The SysMod Studio workbench: the component palette on the left, a wired SystemCore robot with Ground Intake and Shooter subsystems on the architecture diagram, and the Problems panel below](assets/architecture-workbench.png)
 
