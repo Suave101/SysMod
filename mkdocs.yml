@@ -7,6 +7,7 @@ nav:
       - Moscow Selector: getting-started/moscow-selector.md
       - Decision Matrix: getting-started/decision-matrix.md
   - Architecture: architecture.md
+  - FRC Wiring Rules: wiring-rules.md
   - Hardware Validation: hardware-validation.md
   - Robot Behavior (Soar): robot-behavior.md
   - Formal Verification:
