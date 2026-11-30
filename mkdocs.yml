@@ -10,6 +10,7 @@ nav:
   - FRC Wiring Rules: wiring-rules.md
   - Hardware Validation: hardware-validation.md
   - Robot Behavior (Soar): robot-behavior.md
+  - Exporting: exporting.md
   - Formal Verification:
       - What is AADL?: verification/what-is-aadl.md
       - What is AGREE?: verification/what-is-agree.md
