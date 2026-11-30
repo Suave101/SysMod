@@ -6,7 +6,7 @@ The repo owner (GitHub `Suave101`) is a researcher in the ASSIST Lab, **not** an
 
 ## Working agreements
 - **Never commit or push unless asked.** The owner writes commit messages themselves. Leave changes staged/unstaged and summarize them so they can write the message.
-- If you do commit: end messages with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`; PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
+- If you do commit: **DO NOT** end messages with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`; PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
 - Verify in the real app (see "Testing in the app") and with the test scripts before calling something done. Report what wasn't verified.
 - Don't guess unpublished hardware numbers (e.g. SystemCore power/brownout). Leave them out and document why.
 - Docs style: plain, short sentences; tables for comparisons; explain for students and judges who don't know AADL.
