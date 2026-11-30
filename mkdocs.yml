@@ -6,6 +6,8 @@ nav:
       - Design Brief: getting-started/design-brief.md
       - Moscow Selector: getting-started/moscow-selector.md
       - Decision Matrix: getting-started/decision-matrix.md
+  - Architecture: architecture.md
+  - FRC Wiring Rules: wiring-rules.md
       - Architecture Canvas: getting-started/architecture-canvas.md
       - Exports: getting-started/exports.md
   - Reference:
@@ -13,6 +15,7 @@ nav:
       - Verification Rules: reference/verification-rules.md
   - Hardware Validation: hardware-validation.md
   - Robot Behavior (Soar): robot-behavior.md
+  - Exporting: exporting.md
   - Formal Verification:
       - What is AADL?: verification/what-is-aadl.md
       - What is AGREE?: verification/what-is-agree.md
