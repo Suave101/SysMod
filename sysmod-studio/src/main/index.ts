@@ -3,6 +3,7 @@ import * as path from 'path';
 import * as fs from 'fs';
 import { registerJKindHandlers } from './jkind';
 import windowIcon from '../../resources/icon.png?asset';
+import { join } from 'path'
 
 registerJKindHandlers();
 
@@ -37,6 +38,7 @@ function createWindow(): void {
   const mainWindow = new BrowserWindow({
     width: 1280,
     height: 800,
+    icon: join(__dirname, '../../assets/logo.svg'),
     show: false,
     autoHideMenuBar: true,
     // Windows and macOS take the icon from the installed app; Linux needs it on the window
